@@ -1,5 +1,7 @@
 # Unity Amber Shader
 
+![Unity 编辑器中的琥珀材质效果与 Amplify 节点](docs/images/amber-preview.png)
+
 琥珀与内部蚊子的 Unity 材质实验。琥珀 Shader 包含边缘光、次表面散射近似、气泡、MatCap、环境反射和屏幕空间纹理参数。两个 Shader 都保留 Amplify Shader Editor 的节点数据。
 
 本仓库保存 2026-11-30 从本地工程复制的归档快照。
@@ -15,7 +17,7 @@ cd unity-amber-shader
 git lfs pull
 ```
 
-等待 Unity 导入结束后，打开 `Assets/Scenes/SampleScene.unity`。它是原工程构建设置中启用的场景。工程还包含 `Assets/New Scene.unity`。
+等待 Unity 导入结束后，打开 `Assets/New Scene.unity` 查看上方截图对应的琥珀效果。原工程构建设置中启用的 `Assets/Scenes/SampleScene.unity` 也一并保留。
 
 - `Assets/User/Shader` 保存琥珀、蚊子 Shader 和展示材质。
 - `Assets/User/Amber` 保存模型、贴图、PSD 和环境图。
@@ -30,6 +32,8 @@ PSD、FBX、EXR 和 Unity 资源包使用 Git LFS，`.meta` 文件随资源一�
 
 首次上传后，已从 GitHub 重新获取 Git 提交和全部 34 个 LFS 对象。LFS 对象通过 GitHub 官方接口下载，逐项 SHA-256 校验及 `git lfs fsck` 均通过，重新检出的工作目录干净。普通 Git LFS 回下载在本机网络下出现等待和超时，后续下载也可能需要检查代理设置。
 
-2026-11-30 尝试使用 Unity 2022.3.17f1c1 批处理打开测试副本。全新导入和补充原工程依赖缓存后均在 Package Manager 初始化时退出，报错为 `The "path" argument must be of type string. Received undefined`。因此场景打开、Shader 编译和最终画面仍待人工验证，仓库尚无经过核验的效果截图。
+2026-11-30，项目作者使用 Unity 2022.3.17f1c1 正常打开原工程，并提供本页截图，确认琥珀效果与 Amplify 节点可以显示。截图对应 `New Scene` 场景。
 
-原工程启用了 URP，两个生成的 Shader 引用了内置管线的 include 文件；之后复用时需要检查对应管线的兼容情况。
+同日自动化检查测试副本时，在 Package Manager 初始化阶段遇到 `The "path" argument must be of type string. Received undefined`。这一记录反映本次批处理检查的限制；重新克隆副本的编辑器显示效果仍待验证。
+
+工程包配置包含 URP，两个生成的 Shader 保留内置管线的 include。复用时可参考归档设置及作者截图中的 Legacy/Unlit 节点配置。
