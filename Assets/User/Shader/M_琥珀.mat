@@ -1,0 +1,139 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: "M_\u7425\u73C0"
+  m_Shader: {fileID: 4800000, guid: 9764939039353504e98c2e16d5ba3f5e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AmberMatCap:
+        m_Texture: {fileID: 2800000, guid: 5ee8fe1dfdaca6c47bd056ebcc01bb7d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AmbertCubeMap:
+        m_Texture: {fileID: 8900000, guid: afa2498ef156cf045b52076951dac8aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _D_Bubble:
+        m_Texture: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _D_Bubble2:
+        m_Texture: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _M_Amber:
+        m_Texture: {fileID: 2800000, guid: 20c4c05208d9a204e9a78f91595c70f8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _N_Amber:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _N_Amber1:
+        m_Texture: {fileID: 2800000, guid: a95f8b9e5c61c1144b69751a4e7c7cf0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _N_Amber2:
+        m_Texture: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _N_Amber3:
+        m_Texture: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StoneNormal:
+        m_Texture: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample0:
+        m_Texture: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample1:
+        m_Texture: {fileID: 8900000, guid: afa2498ef156cf045b52076951dac8aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample2:
+        m_Texture: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _amber_bubble:
+        m_Texture: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _amber_mix:
+        m_Texture: {fileID: 2800000, guid: 20c4c05208d9a204e9a78f91595c70f8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _amber_n1:
+        m_Texture: {fileID: 2800000, guid: a95f8b9e5c61c1144b69751a4e7c7cf0, type: 3}
+        m_Scale: {x: 2, y: 2}
+        m_Offset: {x: 0, y: 0}
+    - _amber_n2:
+        m_Texture: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _normals_exporthr:
+        m_Texture: {fileID: 2800000, guid: c147bf331617e04419e9c24afec71f2b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CubeMap_Strength: 0.2
+    - _Distortion_Strength: 0
+    - _Float0: 0.182
+    - _Float1: 0
+    - _Float2: 0
+    - _Height: 0.9
+    - _Height1: 0.8
+    - _Normal_Strength: 0.984
+    - _Power_Exp: 0
+    - _Power_Strength: 0
+    - _Refract_Strength: 0
+    - _SSS_Exp: 1.22
+    - _SSS_Normal_Strength: 0
+    - _SSS_Strength: 1
+    - _Sacle: 1
+    - _Sacle1: 1.9
+    - _ScreenUV_Scale: 2.91
+    - _ScreenUV_Strength: 0.044
+    - _Strength: 0.05
+    - _Strength1: 0.08
+    m_Colors:
+    - _Base_Color: {r: 1, g: 0.7944628, b: 0, a: 0}
+    - _Bubble_Color: {r: 0.95283, g: 0.763147, b: 0, a: 0}
+    - _Clip_Color: {r: 0.8584906, g: 0.5261096, b: 0.21462265, a: 0}
+    - _Color0: {r: 1, g: 0.6428058, b: 0, a: 0}
+    - _Lambert_Color: {r: 0.7735849, g: 0.43105942, b: 0.13501236, a: 0}
+    - _MatCap_Color: {r: 0.99056596, g: 0.7568887, b: 0.13550186, a: 0}
+    - _Noise_Color: {r: 0.32075456, g: 0.32003376, b: 0.31924158, a: 0}
+    - _Noise_Color_2: {r: 1, g: 1, b: 1, a: 0}
+    - _Power_Strength: {r: 65, g: 0.5, b: 0, a: 0}
+    - _Rim_Color: {r: 0.7058823, g: 0.6, b: 0.34509796, a: 0}
+    - _SSS_Color: {r: 0.8588236, g: 0.5254902, b: 0.21568617, a: 1}
+    - _ScreenTex_Color: {r: 0.95283, g: 0.763147, b: 0, a: 0}
+    - _Specular_Color: {r: 1, g: 1, b: 1, a: 0}
+    - _Vector1: {r: 1, g: 5, b: 0, a: 0}
+  m_BuildTextureStacks: []

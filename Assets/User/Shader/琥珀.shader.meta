@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 9764939039353504e98c2e16d5ba3f5e
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _M_Amber: {fileID: 2800000, guid: 20c4c05208d9a204e9a78f91595c70f8, type: 3}
+  - _D_Bubble: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+  - _N_Amber2: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+  - _AmberMatCap: {fileID: 2800000, guid: 5ee8fe1dfdaca6c47bd056ebcc01bb7d, type: 3}
+  - _D_Bubble2: {fileID: 2800000, guid: bef699ac09e4b064ca5b7778e082d73c, type: 3}
+  - _N_Amber3: {fileID: 2800000, guid: fb6d18a19889d904294b8d13fbe35890, type: 3}
+  - _N_Amber1: {fileID: 2800000, guid: a95f8b9e5c61c1144b69751a4e7c7cf0, type: 3}
+  - _AmbertCubeMap: {fileID: 8900000, guid: afa2498ef156cf045b52076951dac8aa, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
